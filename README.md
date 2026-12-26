@@ -9,7 +9,7 @@
   <a href="mailto:yuvrajsingh9027249999@gmail.com">Email</a>
 </p>
 
-I build **real-time voice AI at Innovativus Technologies**. My Twilio assistant handles inbound and outbound calls, looks up answers in a knowledge base and speaks them back to the caller. It cut average call handling time by **55%**.
+I build **real-time voice AI and Pacibook at Innovativus Technologies**. My Twilio assistant handles inbound and outbound calls, looks up answers in a knowledge base and speaks them back to the caller. It cut average call handling time by **55%**.
 
 Outside work, I build developer tools and contribute fixes to open-source projects. My [engineering overview](https://github.com/yuvrajnode/resume-main) covers the rest of my work.
 
