@@ -1,10 +1,10 @@
-<a href="https://prj-livid.vercel.app/">
+<a href="https://yuvrajnode.vercel.app/">
   <img src="./assets/profile-header.svg" width="100%" alt="Yuvraj Singh — Software Engineer. Backend systems, voice AI and developer tools.">
 </a>
 
 <p align="center">
-  <a href="https://prj-livid.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://prj-livid.vercel.app/assets/yuvraj-singh-resume.pdf">Resume</a> &nbsp; · &nbsp;
+  <a href="https://yuvrajnode.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://yuvrajnode.vercel.app/assets/yuvraj-singh-resume.pdf">Resume</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/yuvrajnode/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:yuvrajsingh9027249999@gmail.com">Email</a>
 </p>
